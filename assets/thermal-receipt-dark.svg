@@ -37,7 +37,7 @@
 
   <!-- Receipt Header -->
   <text x="275.0" y="60" text-anchor="middle" font-family="'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="800" letter-spacing="1.5" fill="#ECEAE3">GITHUB RECEIPT</text>
-  <text x="275.0" y="77" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#9A968C">@Nileshh-01  ·  synced 2026-12-30</text>
+  <text x="275.0" y="77" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#9A968C">@Nileshh-01  ·  synced 2026-12-31</text>
   <text x="84" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#383732">------------------------------------------------</text>
 
   <!-- Itemized receipt rows -->
