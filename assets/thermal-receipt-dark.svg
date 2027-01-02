@@ -37,7 +37,7 @@
 
   <!-- Receipt Header -->
   <text x="275.0" y="60" text-anchor="middle" font-family="'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="800" letter-spacing="1.5" fill="#ECEAE3">GITHUB RECEIPT</text>
-  <text x="275.0" y="77" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#9A968C">@Nileshh-01  ·  synced 2027-01-01</text>
+  <text x="275.0" y="77" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#9A968C">@Nileshh-01  ·  synced 2027-01-02</text>
   <text x="84" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#383732">------------------------------------------------</text>
 
   <!-- Itemized receipt rows -->
@@ -45,7 +45,7 @@
   <text x="466" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" font-weight="700" fill="#ECEAE3">18</text>
 
   <text x="84" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" fill="#ECEAE3">Recent public commits</text>
-  <text x="466" y="134" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" font-weight="700" fill="#ECEAE3">38</text>
+  <text x="466" y="134" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" font-weight="700" fill="#ECEAE3">34</text>
 
   <text x="84" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" fill="#ECEAE3">Member since</text>
   <text x="466" y="154" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.2" fill="#ECEAE3">Sep 2024</text>
@@ -57,7 +57,7 @@
   <text x="84" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9.5" fill="#9A968C">Languages by repo size (self-built only)</text>
 <text x="84" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11" fill="#ECEAE3" xml:space="preserve">JavaScript  █████░░░░░░░░░  33.7%</text>
 <text x="84" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11" fill="#ECEAE3" xml:space="preserve">CSS         ████░░░░░░░░░░  30.0%</text>
-<text x="84" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11" fill="#ECEAE3" xml:space="preserve">C++         ███░░░░░░░░░░░  24.1%</text>
+<text x="84" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11" fill="#ECEAE3" xml:space="preserve">C++         ███░░░░░░░░░░░  24.0%</text>
 <text x="84" y="285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11" fill="#ECEAE3" xml:space="preserve">HTML        ██░░░░░░░░░░░░  12.2%</text>
 
   <!-- Barcode + moving oxblood scanner -->
